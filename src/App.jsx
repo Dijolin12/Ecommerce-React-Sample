@@ -7,6 +7,7 @@ import Login from './pages/Login';
 import SignUp from './pages/SignUp';
 import Categories from './pages/categories';
 import Catproduct from './pages/catproduct';
+import GetPost from './pages/getPost';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="/signup" element={<SignUp />} />
         <Route path="/categories" element={<Categories />} />
         <Route path="/catproduct/:categories" element={<Catproduct />} />
+        <Route path='/getpost' element={<GetPost />} />
 
       </Routes>
     </Router>
